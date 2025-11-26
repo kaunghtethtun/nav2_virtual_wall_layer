@@ -1,0 +1,8 @@
+<library path="virtual_wall_layer">
+  <class type="virtual_wall_layer::VirtualWallLayer" base_class_type="nav2_costmap_2d::Layer">
+    <description>
+      A costmap layer plugin that adds virtual walls to the costmap.
+      Virtual walls are defined as line segments and marked as lethal obstacles.
+    </description>
+  </class>
+</library>
